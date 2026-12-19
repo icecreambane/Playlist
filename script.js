@@ -512,6 +512,9 @@ const playlist = {
     "Nightcall - Kavinsky": ["Nightcall_Kavinsky","rgb(251 114 168)",["English","Pop"]],
     "Shoot - AI (no na)": ["Shoot_AI","rgb(251 114 168)",["English","Pop"]],
             "REDRED - Cortis": ["REDRED_Cortis","rgb(251 114 168)",["Korean","Pop"]],
+    "大唐盛世 - 琵琶行": ["大唐盛世_琵琶行","rgb(251 114 168)",["Chinese","Instrumental"]],
+        "烟雨云台 - 何天程": ["烟雨云台_何天程","rgb(251 114 168)",["Chinese","Instrumental"]],
+        "kiss it better - Rihanna": ["kiss_it_better_rihanna","rgb(251 114 168)",["English","Pop"]],
 
     
 
